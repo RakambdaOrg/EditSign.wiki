@@ -31,7 +31,7 @@ Example with an array of strings: `["value1", "value2", "value3"]`
 
 ### Minecraft ids
 When an item or block is expected, you'll have to enter its id as a `string`.
-You can obtain it in-game by pressing `CTRL+H` and hover an item in your inventory.
+You can obtain it in-game by pressing `CTRL + H` and hover an item in your inventory.
 Its id will be displayed in gray under the name and have a format of `mod_id:item_name`.
 
 ## FallingTree values
@@ -59,8 +59,8 @@ Its id will be displayed in gray under the name and have a format of `mod_id:ite
 
 ### Array
 * tree
-  * logs_blacklisted: Array of Minecraft ids (eg: `["minecraft:cobblestone"])`
-  * logs_whitelisted: Array of Minecraft ids (eg: `["minecraft:cobblestone"])`
+  * logs_blacklisted: Array of Minecraft ids (eg: `["minecraft:cobblestone"]`)
+  * logs_whitelisted: Array of Minecraft ids (eg: `["minecraft:cobblestone"]`)
 * tools
-  * blacklisted: Array of Minecraft ids (eg: `["minecraft:diamond_axe"])`
-  * whitelisted: Array of Minecraft ids (eg: `["minecraft:diamond_axe"])`
+  * blacklisted: Array of Minecraft ids (eg: `["minecraft:diamond_axe"]`)
+  * whitelisted: Array of Minecraft ids (eg: `["minecraft:diamond_axe"]`)
